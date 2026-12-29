@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Industrial production",
+  "hosts": [
+    "apisidra.ibge.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_industrial_production",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_INDUSTRIAL_PRODUCTION.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
